@@ -59,5 +59,10 @@ pokemove = open("./moves.json", encoding="utf8")
 moves = json.load(pokemove)
 
 def poke_moves(pokemon_list):
-    print(pokemove["type"]["moves"])
+#input pokemon
+    #search_poke=input("What pokemon?")
+#find type
+#find moves
+#print accuracy, ename, power, pp?
+    print(moves)
 poke_moves(data)
