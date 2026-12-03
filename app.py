@@ -62,14 +62,13 @@ def poke_moves(pokemon_list):
 #input pokemon
     search_poke=input("What pokemon?").capitalize()
     for pokemon in data:
-        #if search_poke in pokemon["name"]["english"]:
-        for move in "type":
             if search_poke in pokemon["name"]["english"]:
-
+                if moves["type"] in pokemon["type"]:
+                    print(moves)
 #find type
             #print(pokemon["type"])
 #find moves
-                print(moves)
+                #print(moves)
 #print ename
-    print()
+            #print(moves)
 poke_moves(data)
