@@ -59,27 +59,14 @@ pokemove = open("./moves.json", encoding="utf8")
 moves = json.load(pokemove)
 
 def poke_moves(pokemon_list):
-#input pokemon
-<<<<<<< HEAD
-    search_poke=input("What pokemon?")
-    for pokemon in data:
-        if search_poke in pokemon["name"]["english"]:
-
-#find type
-            #print(pokemon["type"])
-#find moves
-            print(moves)
-=======
     search_poke=input("What pokemon?").capitalize()
     for pokemon in data:
-            if search_poke in pokemon["name"]["english"]:
-                if moves["type"] in pokemon["type"]:
-                    print(moves)
-#find type
-            #print(pokemon["type"])
-#find moves
-                #print(moves)
->>>>>>> 5448234e3bcd10744595be3a780c871b8949b795
-#print ename
-            #print(moves)
+        if search_poke in pokemon["name"]["english"]:
+            for move in moves:
+                if move["type"] in pokemon["type"]:
+                    print(move["ename"])
+    if poke_moves:
+        print(move["ename"])
+    else:
+        print("no")
 poke_moves(data)
