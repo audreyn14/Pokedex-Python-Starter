@@ -39,7 +39,6 @@ def pokemon_type(pokemon_list):
 
 
 #Develop a function to find all pokemon matching the name the user searched for. Ex. if "Char" return Charmander, Charmeleon and Charizard. Make the user aware if no pokemon was found. 
-#fix?
 def pokemon_name(pokemon_list):
     search_name=input("What pokemon?")
     matches=[]
@@ -61,6 +60,7 @@ moves = json.load(pokemove)
 
 def poke_moves(pokemon_list):
 #input pokemon
+<<<<<<< HEAD
     search_poke=input("What pokemon?")
     for pokemon in data:
         if search_poke in pokemon["name"]["english"]:
@@ -69,7 +69,17 @@ def poke_moves(pokemon_list):
             #print(pokemon["type"])
 #find moves
             print(moves)
+=======
+    search_poke=input("What pokemon?").capitalize()
+    for pokemon in data:
+            if search_poke in pokemon["name"]["english"]:
+                if moves["type"] in pokemon["type"]:
+                    print(moves)
+#find type
+            #print(pokemon["type"])
+#find moves
+                #print(moves)
+>>>>>>> 5448234e3bcd10744595be3a780c871b8949b795
 #print ename
-    
+            #print(moves)
 poke_moves(data)
-
