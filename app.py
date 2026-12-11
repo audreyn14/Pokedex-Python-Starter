@@ -65,8 +65,5 @@ def poke_moves(pokemon_list):
             for move in moves:
                 if move["type"] in pokemon["type"]:
                     print(move["ename"])
-    if poke_moves:
-        print(move["ename"])
-    else:
-        print("no")
+
 poke_moves(data)
